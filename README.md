@@ -1,9 +1,9 @@
 <div align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="80" />
-  <h1 align="center">Harsh Bari</h1>
+  <h1 align="center">Haarsh Bari</h1>
   
   <h3 align="center">
-    <span style="color: #4F46E5">Full Stack Architect</span> &nbsp;|&nbsp; 
+    <span style="color: #4F46E5">Full Stack Engineer</span> &nbsp;|&nbsp; 
     <span style="color: #10B981">AI Systems Engineer</span> &nbsp;|&nbsp; 
     <span style="color: #F59E0B">Automation Specialist</span>
   </h3>

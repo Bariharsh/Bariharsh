@@ -107,5 +107,5 @@ I operate across the entire computing spectrum—from low-level memory managemen
 <br />
 
 <div align="center">
-  <small>Designed with 💻 by <strong>Harsh Bari</strong></small>
+  <small>Designed with 💻 by <strong>Haarsh Bari</strong></small>
 </div>

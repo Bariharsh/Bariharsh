@@ -29,19 +29,6 @@
 
 ---
 
-## ⚡ Engineering Masterpieces
-
-| **Project** | **Tech Stack** | **Engineering Impact** |
-| :--- | :--- | :--- |
-| **🤖 Vetra AI**<br>*(Autonomous Recruitment)* | `Svelte` `Supabase` `Vector DB` `LLMs` | • **AI Engine:** Engineered a candidate ranking system using **Vector Embeddings** & LLMs with 95% accuracy.<br>• **Real-Time:** Built live dashboards using **WebSockets** for instant pipeline updates. |
-| **🌍 Lakshpath Global**<br>*(Visa & Immigration)* | `Astro` `Svelte` `Tailwind` `Web3Forms` | • **100/100 Perf:** Architected a static-first solution achieving near-instant load times.<br>• **SEO Dominance:** Optimized for local search visibility using advanced Schema markup. |
-| **🛍️ Pragati Trading**<br>*(B2B Ecommerce)* | `Next.js` `Node.js` `Redis` `MongoDB` | • **High-Scale:** Built a full-featured marketplace with Amazon-style order management.<br>• **Caching:** Integrated **Redis** to reduce API latency by 60% for high-volume catalogs. |
-| **🎙️ Voxa AI**<br>*(Voice Assistant)* | `Google Agentic SDK` `FastAPI` `Gemini` | • **Voice I/O:** Implemented real-time hotword detection and voice execution.<br>• **Agentic Workflow:** Integrated **Google Agentic SDK** for autonomous task execution. |
-
-<br />
-
----
-
 ## 🛠️ The Technical Arsenal
 
 I operate across the entire computing spectrum—from low-level memory management in C++ to high-level autonomous agents.
@@ -96,12 +83,30 @@ I operate across the entire computing spectrum—from low-level memory managemen
 
 ---
 
+## ⚡ Engineering Masterpieces
+
+| **Project** | **Tech Stack** | **Engineering Impact** |
+| :--- | :--- | :--- |
+| **🤖 Vetra AI**<br>*(Autonomous Recruitment)* | `Svelte` `Supabase` `Vector DB` `LLMs` | • **AI Engine:** Engineered a candidate ranking system using **Vector Embeddings** & LLMs with 95% accuracy.<br>• **Real-Time:** Built live dashboards using **WebSockets** for instant pipeline updates. |
+| **🌍 Lakshpath Global**<br>*(Visa & Immigration)* | `Astro` `Svelte` `Tailwind` `Web3Forms` | • **100/100 Perf:** Architected a static-first solution achieving near-instant load times.<br>• **SEO Dominance:** Optimized for local search visibility using advanced Schema markup. |
+| **🛍️ Pragati Trading**<br>*(B2B Ecommerce)* | `Next.js` `Node.js` `Redis` `MongoDB` | • **High-Scale:** Built a full-featured marketplace with Amazon-style order management.<br>• **Caching:** Integrated **Redis** to reduce API latency by 60% for high-volume catalogs. |
+| **🎙️ Voxa AI**<br>*(Voice Assistant)* | `Google Agentic SDK` `FastAPI` `Gemini` | • **Voice I/O:** Implemented real-time hotword detection and voice execution.<br>• **Agentic Workflow:** Integrated **Google Agentic SDK** for autonomous task execution. |
+
+<br />
+
+---
+
 ## 📊 GitHub Intelligence
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bariharsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Harsh's Stats" />
+  <a href="https://github.com/bariharsh">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=bariharsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true" alt="Harsh's Stats" />
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=bariharsh&theme=tokyonight&hide_border=true&background=0D1117" alt="Harsh's Streak" />
+  </a>
+  
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bariharsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bariharsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Top Languages" />
 </div>
 
 <br />

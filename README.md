@@ -66,6 +66,7 @@ I possess a diverse toolkit allowing me to operate across the entire stack, from
   <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavsScript-007ACC?style=for-the-badge&logo=javascript&logoColor=yellow" />
 </p>
 
 ### **⚙️ Backend & Systems**

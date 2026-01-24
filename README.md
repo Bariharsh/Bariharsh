@@ -3,7 +3,6 @@
   <h1 align="center">Haarsh Bari</h1>
   
   <h3 align="center">
-    <span style="color: #4F46E5">Systems Architect</span> &nbsp;|&nbsp; 
     <span style="color: #10B981">AI Engineer</span> &nbsp;|&nbsp; 
     <span style="color: #F59E0B">Full Stack Developer</span>
   </h3>

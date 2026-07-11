@@ -1,81 +1,134 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Haarsh+Bari;AI+%2F+ML+Engineer;Full+Stack+Developer;Building+Autonomous+AI+Systems" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:10B981,100:0D1117&height=180&section=header" />
 
-<p>
-  <a href="https://haarshbari.xyz" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-haarshbari.xyz-10B981?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/bariharsh18" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:harshbari227@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+<h1 align="center" style="font-family: 'JetBrains Mono', monospace;">HAARSH BARI</h1>
+
+<p align="center">
+<img src="https://img.shields.io/badge/-AI%2FML%20ENGINEER-0D1117?style=flat-square&labelColor=0D1117&color=10B981" height="24"/>
+&nbsp;
+<img src="https://img.shields.io/badge/-FULL%20STACK%20DEVELOPER-0D1117?style=flat-square&labelColor=0D1117&color=F59E0B" height="24"/>
 </p>
+
+<p align="center"><i>"Architecting intelligent systems that ship — not just prototypes that impress."</i></p>
+
+<br/>
+
+<a href="https://haarshbari.xyz"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://linkedin.com/in/bariharsh18"><img src="https://img.shields.io/badge/LinkedIn-10B981?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>
+<a href="mailto:harshbari227@gmail.com"><img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://github.com/Bariharsh"><img src="https://img.shields.io/badge/GitHub-10B981?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" /></a>
 
 </div>
 
 <br/>
 
-## 👋 About Me
-
-I'm an **AI/ML Engineer & Full Stack Developer** based in Ahmedabad, India, focused on building end-to-end intelligent systems — from LLM-powered recruitment platforms and CNN-based medical imaging to semantic search engines and production-grade web apps.
-
-- 🔭 Currently building **Vetra AI** — an autonomous AI recruitment SaaS platform
-- 🧠 Deep interest in **LLMs, RAG pipelines, vector search, and agentic workflows**
-- 💼 Backend Developer Intern @ **Japaate (Ibamaa Private Limited)**
-- 🎓 Pursuing **MCA** @ Indus University, Ahmedabad
-- 📫 Reach me at **harshbari227@gmail.com**
-
-<br/>
-
-## 🛠️ Tech Stack
+<!-- ================= IMPACT STRIP ================= -->
+<div align="center">
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td align="center" width="20%">
+
+### 95%
+<sub>candidate matching<br/>accuracy — Vetra AI</sub>
+
+</td>
+<td align="center" width="20%">
+
+### 90%+
+<sub>validation accuracy —<br/>pneumonia CNN</sub>
+
+</td>
+<td align="center" width="20%">
+
+### 60%
+<sub>API latency reduced<br/>via Redis caching</sub>
+
+</td>
+<td align="center" width="20%">
+
+### 100/100
+<sub>Lighthouse score —<br/>Lakshpath Global</sub>
+
+</td>
+<td align="center" width="20%">
+
+### <200ms
+<sub>inference latency —<br/>code completion engine</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+
+<br/>
+
+## &nbsp;🖋️&nbsp; About
+
+I'm an AI/ML Engineer and Full Stack Developer based in Ahmedabad, India, currently pursuing my **MCA at Indus University**. I work across the entire stack — from fine-tuning LLMs and building FAISS-backed semantic search pipelines, to shipping Next.js frontends and Redis-cached production APIs.
+
+Most recently I was a **Backend Developer Intern at Japaate (Ibamaa Private Limited)**, where I built and maintained REST APIs in a fully remote, cross-functional team.
+
+My focus right now is **agentic AI systems** — software that doesn't just respond, but plans, acts, and completes tasks autonomously. My project **Vetra AI** is a live example of that philosophy applied to recruitment.
+
+<br/>
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+
+<br/>
+
+## &nbsp;🧬&nbsp; Stack
+
+<table width="100%">
+<tr>
+<td valign="top" width="25%">
 
 **Languages**
-<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
 
-**AI / ML & LLMs**
-<br/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/FAISS-4285F4?style=flat-square" />
+<img src="https://skillicons.dev/icons?i=python&theme=dark" height="36"/>&nbsp;Python<br/>
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" height="36"/>&nbsp;TypeScript<br/>
+<img src="https://skillicons.dev/icons?i=js&theme=dark" height="36"/>&nbsp;JavaScript<br/>
+<img src="https://skillicons.dev/icons?i=java&theme=dark" height="36"/>&nbsp;Java<br/>
+<img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="36"/>&nbsp;C++
 
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="25%">
+
+**AI / ML**
+
+<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" height="36"/>&nbsp;TensorFlow<br/>
+<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="36"/>&nbsp;PyTorch<br/>
+🔗&nbsp;LangChain<br/>
+🧠&nbsp;OpenAI / HF<br/>
+📐&nbsp;FAISS
+
+</td>
+<td valign="top" width="25%">
 
 **Frontend**
-<br/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" />
-<img src="https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
 
-**Backend & Data**
-<br/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="36"/>&nbsp;Next.js<br/>
+<img src="https://skillicons.dev/icons?i=react&theme=dark" height="36"/>&nbsp;React<br/>
+<img src="https://skillicons.dev/icons?i=svelte&theme=dark" height="36"/>&nbsp;Svelte<br/>
+<img src="https://skillicons.dev/icons?i=astro&theme=dark" height="36"/>&nbsp;Astro<br/>
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="36"/>&nbsp;Tailwind
+
+</td>
+<td valign="top" width="25%">
+
+**Backend / Infra**
+
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="36"/>&nbsp;Node.js<br/>
+<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" height="36"/>&nbsp;FastAPI<br/>
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="36"/>&nbsp;MongoDB<br/>
+<img src="https://skillicons.dev/icons?i=redis&theme=dark" height="36"/>&nbsp;Redis<br/>
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" height="36"/>&nbsp;Docker
 
 </td>
 </tr>
@@ -83,90 +136,107 @@ I'm an **AI/ML Engineer & Full Stack Developer** based in Ahmedabad, India, focu
 
 <br/>
 
-## 🚀 Featured Projects
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
 
-<table>
-<tr>
-<td width="50%">
+<br/>
 
-### 🤖 [Vetra AI](https://github.com/Bariharsh)
-**Autonomous AI Recruitment SaaS**
+## &nbsp;🗂️&nbsp; Selected Work
 
-Screens & ranks candidates using vector embeddings and LLM analysis with **95% matching accuracy**. Semantic search via FAISS + cosine similarity surfaces top candidates in under 2 seconds, with a real-time Svelte + WebSockets dashboard.
+<br/>
 
-`Svelte` `Supabase` `FAISS` `LLMs` `WebSockets`
+**🤖&nbsp; Vetra AI** — *Autonomous AI Recruitment SaaS*
+&nbsp;·&nbsp; `Svelte` `Supabase` `FAISS` `LLMs` `WebSockets`
 
-</td>
-<td width="50%">
+Screens and ranks candidates using vector embeddings + LLM analysis at **95% matching accuracy**. FAISS-backed semantic search surfaces top candidates in under 2 seconds; live dashboard built on Svelte and WebSockets. Multi-tier subscription system secured with Supabase Auth + RBAC.
 
-### 🩺 Automated Pneumonia Detection
-**CNN-Based Medical Imaging**
+<br/>
 
-Deep learning classifier trained on 5,000+ chest X-rays achieving **90%+ validation accuracy**, using transfer learning and data augmentation to reduce overfitting.
+**🩺&nbsp; Automated Pneumonia Detection** — *CNN-Based Medical Imaging*
+&nbsp;·&nbsp; `TensorFlow` `Keras` `CNN` `Transfer Learning`
 
-`TensorFlow` `Keras` `CNN` `Transfer Learning`
+Image classifier trained on **5,000+ chest X-rays**, hitting **90%+ validation accuracy**, benchmarked on precision, recall, F1, and AUC-ROC. Transfer learning and augmentation techniques applied to offset limited data.
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+<br/>
 
-### 🛍️ Pragati Trading
-**B2B & Retail E-Commerce Platform**
+**🛍️&nbsp; Pragati Trading** — *B2B & Retail E-Commerce Platform*
+&nbsp;·&nbsp; `Next.js` `Node.js` `Redis` `MongoDB` `JWT`
 
-Full-featured marketplace with Amazon-style order management, JWT auth, and Redis caching that cut API latency by **60%** under high-traffic conditions.
+Full marketplace build: catalog, cart, checkout, Amazon-style multi-address selection, admin dashboard. Redis caching cut backend **API latency by 60%** under high-traffic load.
 
-`Next.js` `Node.js` `Redis` `MongoDB`
+<br/>
 
-</td>
-<td width="50%">
+**🌍&nbsp; Lakshpath Global** — *Visa & Immigration Services Platform*
+&nbsp;·&nbsp; `Astro` `Svelte` `Tailwind CSS`
 
-### 🌍 Lakshpath Global
-**Visa & Immigration Services Platform**
-
-Static-first site built with Astro + Svelte achieving a **100/100 performance score**, with Schema-driven SEO for local search dominance.
-
-`Astro` `Svelte` `Tailwind CSS`
-
-</td>
-</tr>
-</table>
+Static-first, SEO-optimized site scoring a perfect **100/100 on Lighthouse**. Schema markup drives local search visibility; Web3Forms handles lead capture.
 
 <details>
-<summary><b>🔍 More Projects</b></summary>
+<summary><b>View additional projects</b></summary>
 <br/>
 
-- **Movie Recommendation System** — Content-based & collaborative filtering engine using TF-IDF and cosine similarity on the 5,000-title TMDB dataset, served via FastAPI.
-- **AI Code Review Environment** — LLM-powered tool that auto-analyzes pull requests for bugs and security issues with inline comments and a diff viewer.
-- **AI Code Completion Engine** — Fine-tuned LLM for context-aware, multi-line code completions with sub-200ms inference latency.
+| Project | What it does | Stack |
+|---|---|---|
+| **Movie Recommendation System** | Content & collaborative filtering on the 5,000-title TMDB dataset via TF-IDF + cosine similarity | `scikit-learn` `FastAPI` |
+| **AI Code Review Environment** | Auto-analyzes PRs for bugs & vulnerabilities with inline comments and a diff viewer | `OpenAI API` `Hugging Face` |
+| **AI Code Completion Engine** | Fine-tuned LLM for multi-line code completion at sub-200ms latency | `LLM Fine-Tuning` `FastAPI` |
 
 </details>
 
 <br/>
 
-## 📊 GitHub Analytics
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+
+<br/>
+
+## &nbsp;💼&nbsp; Experience & Education
+
+<table width="100%">
+<tr><td width="15%"><b>Apr 2026 –<br/>Jun 2026</b></td><td width="85%"><b>Backend Developer Intern</b>, Japaate (Ibamaa Private Limited) — Remote<br/><sub>Built & maintained REST APIs; collaborated cross-functionally on feature design, testing, and deployment.</sub></td></tr>
+<tr><td><b>2025 –<br/>Pursuing</b></td><td><b>Master of Computer Applications (MCA)</b>, Indus University, Ahmedabad</td></tr>
+<tr><td><b>2022 –<br/>2025</b></td><td><b>Bachelor of Computer Applications (BCA)</b>, VNSGU University — CGPA 8.13/10</td></tr>
+</table>
+
+<br/>
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+
+<br/>
+
+## &nbsp;📈&nbsp; GitHub Overview
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Bariharsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=F59E0B&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bariharsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&langs_count=8" />
-</div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bariharsh&theme=tokyonight&hide_border=true&background=0D1117&ring=10B981&fire=F59E0B" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Bariharsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=F59E0B&text_color=c9d1d9&count_private=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bariharsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=c9d1d9&langs_count=8" />
+
+<br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Bariharsh&theme=tokyonight&hide_border=true&background=0D1117&ring=10B981&fire=F59E0B" />
+
+<br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bariharsh&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=10B981&line=F59E0B&point=ffffff" />
+
 </div>
 
 <br/>
 
-## 🤝 Let's Connect
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+
+<br/>
 
 <div align="center">
 
-<a href="https://haarshbari.xyz" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://linkedin.com/in/bariharsh18" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:harshbari227@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+### Open to opportunities in AI Engineering, LLM Product Development & Full Stack roles
+
+<a href="https://haarshbari.xyz"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://linkedin.com/in/bariharsh18"><img src="https://img.shields.io/badge/LinkedIn-10B981?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>
+<a href="mailto:harshbari227@gmail.com"><img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" /></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Bariharsh&style=for-the-badge&color=10B981" />
+<img src="https://komarev.com/ghpvc/?username=Bariharsh&style=flat-square&color=10B981&label=PROFILE+VIEWS" />
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:10B981,100:0D1117&height=100&section=footer" />

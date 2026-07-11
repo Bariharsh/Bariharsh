@@ -1,181 +1,195 @@
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════════╗
-║                                                                    ║
-║   > whoami                                                        ║
-║   haarsh_bari — AI/ML Engineer · Full Stack Developer             ║
-║                                                                    ║
-║   > location                                                      ║
-║   Ahmedabad, India                                                ║
-║                                                                    ║
-║   > status                                                        ║
-║   building autonomous systems, one commit at a time               ║
-║                                                                    ║
-╚══════════════════════════════════════════════════════════════════╝
-```
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,100:0D1117&height=140&section=header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=6EE7B7&center=true&vCenter=true&width=700&lines=%24+training+model...+done;%24+deploying+to+production...+done;%24+shipping+another+feature...;%24+_" />
+<h1 align="center" style="font-weight:300; letter-spacing:8px;">HAARSH&nbsp;&nbsp;BARI</h1>
+
+<p align="center">
+<sub><b>AI / ML ENGINEER</b>&nbsp;&nbsp;·&nbsp;&nbsp;<b>FULL STACK DEVELOPER</b>&nbsp;&nbsp;·&nbsp;&nbsp;AHMEDABAD, INDIA</sub>
+</p>
 
 <br/>
 
-<a href="https://haarshbari.xyz"><img src="https://img.shields.io/badge/-portfolio-1a1a1a?style=flat-square&logo=vercel&logoColor=6EE7B7" /></a>
-<a href="https://linkedin.com/in/bariharsh18"><img src="https://img.shields.io/badge/-linkedin-1a1a1a?style=flat-square&logo=linkedin&logoColor=6EE7B7" /></a>
-<a href="mailto:harshbari227@gmail.com"><img src="https://img.shields.io/badge/-email-1a1a1a?style=flat-square&logo=gmail&logoColor=6EE7B7" /></a>
-<a href="https://github.com/Bariharsh"><img src="https://img.shields.io/badge/-github-1a1a1a?style=flat-square&logo=github&logoColor=6EE7B7" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=17&duration=3500&pause=1500&color=A8A8A8&center=true&vCenter=true&width=560&lines=Designing+intelligent+systems+that+ship.;LLMs+%C2%B7+vector+search+%C2%B7+production+web+apps.;Currently+building+Vetra+AI." />
+
+<br/><br/>
+
+<a href="https://haarshbari.xyz"><b>Portfolio</b></a>
+&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/bariharsh18"><b>LinkedIn</b></a>
+&nbsp;&nbsp;&nbsp;<a href="https://github.com/Bariharsh"><b>GitHub</b></a>
+&nbsp;&nbsp;&nbsp;<a href="mailto:harshbari227@gmail.com"><b>Email</b></a>
 
 </div>
 
 <br/>
+<br/>
 
-```bash
-$ cat about.md
-```
-
-> An AI/ML Engineer and Full Stack Developer who thinks in systems, not scripts.
-> I build things that watch, decide, and act — recruitment engines that read
-> resumes like a hiring manager, diagnostic models that read X-rays like a
-> radiologist, and web apps that just get out of the user's way.
->
-> Currently pursuing my MCA at Indus University, and previously a Backend
-> Developer Intern at Japaate, where remote-first shipping became second nature.
+<img width="100%" height="1" src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.png"/>
 
 <br/>
 
-```bash
-$ ls -la ./skills
-```
-
-<table width="100%">
+<table width="100%" border="0">
 <tr>
-<th align="left" width="20%">category</th>
-<th align="left">stack</th>
+<td width="55%" valign="top">
+
+### Profile
+
+I design and build intelligent, end-to-end software — recruitment platforms that reason over resumes with LLMs, diagnostic models that read medical scans, and web applications engineered for speed at scale.
+
+Currently completing my **MCA at Indus University**, and previously a Backend Developer Intern at **Japaate**, shipping REST APIs in a fully remote engineering team.
+
+My present focus is **agentic AI** — systems that plan and act, not just respond.
+
+</td>
+<td width="45%" valign="top">
+
+### At a glance
+
+<table>
+<tr><td><b>95%</b></td><td>candidate-match accuracy, Vetra AI</td></tr>
+<tr><td><b>90%+</b></td><td>validation accuracy, pneumonia CNN</td></tr>
+<tr><td><b>60%</b></td><td>latency reduction via Redis</td></tr>
+<tr><td><b>100</b></td><td>Lighthouse score, Lakshpath Global</td></tr>
+<tr><td><b>&lt;200ms</b></td><td>inference, code-completion engine</td></tr>
+</table>
+
+</td>
 </tr>
-<tr><td><code>languages/</code></td><td>Python · TypeScript · JavaScript · Java · C++ · PHP</td></tr>
-<tr><td><code>ai-ml/</code></td><td>TensorFlow · Keras · PyTorch · scikit-learn · LangChain · Hugging Face · FAISS · OpenAI API</td></tr>
-<tr><td><code>frontend/</code></td><td>Next.js · React · Svelte · Astro · Tailwind CSS · Redux</td></tr>
-<tr><td><code>backend/</code></td><td>Node.js · Express · FastAPI · REST · WebSockets · JWT</td></tr>
-<tr><td><code>data/</code></td><td>MongoDB · MySQL · Redis · Supabase · Vector DBs</td></tr>
-<tr><td><code>tooling/</code></td><td>Git · Docker · Postman · VS Code · Linux</td></tr>
 </table>
 
 <br/>
 
-```bash
-$ git log --oneline --stat ./featured-projects
-```
+<img width="100%" height="1" src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.png"/>
+
+<br/>
+
+### Capabilities
 
 <table width="100%">
 <tr>
-<td width="60%">
+<td width="25%" valign="top">
 
-**`a3f21c9`** feat(vetra-ai): autonomous recruitment engine
-<sub>Vector embeddings + LLM analysis · 95% match accuracy · FAISS semantic search returns results in <2s · live Svelte + WebSockets dashboard · Supabase Auth/RBAC</sub>
+**Languages**
 
-</td>
-<td width="40%" align="right">
-<code>Svelte · Supabase · FAISS</code>
-</td>
-</tr>
-<tr><td colspan="2"><hr/></td></tr>
-<tr>
-<td width="60%">
-
-**`7d8e4b2`** feat(pneumonia-cnn): medical imaging classifier
-<sub>Trained on 5,000+ chest X-rays · 90%+ validation accuracy · transfer learning + augmentation to fight overfitting</sub>
+Python
+TypeScript
+JavaScript
+Java
+C++
 
 </td>
-<td width="40%" align="right">
-<code>TensorFlow · Keras · CNN</code>
-</td>
-</tr>
-<tr><td colspan="2"><hr/></td></tr>
-<tr>
-<td width="60%">
+<td width="25%" valign="top">
 
-**`f19a6e0`** feat(pragati-trading): B2B e-commerce platform
-<sub>Full marketplace with catalog/cart/checkout/admin · JWT auth · Redis caching cut latency 60% under load</sub>
+**AI &amp; ML**
 
-</td>
-<td width="40%" align="right">
-<code>Next.js · Redis · MongoDB</code>
-</td>
-</tr>
-<tr><td colspan="2"><hr/></td></tr>
-<tr>
-<td width="60%">
-
-**`2c4b8a1`** feat(lakshpath-global): visa & immigration site
-<sub>Static-first Astro + Svelte build · 100/100 Lighthouse · Schema-driven local SEO</sub>
+TensorFlow / Keras
+PyTorch
+LangChain
+Hugging Face
+FAISS
 
 </td>
-<td width="40%" align="right">
-<code>Astro · Svelte · Tailwind</code>
+<td width="25%" valign="top">
+
+**Frontend**
+
+Next.js
+React
+Svelte
+Astro
+Tailwind CSS
+
+</td>
+<td width="25%" valign="top">
+
+**Backend**
+
+Node.js / Express
+FastAPI
+MongoDB &amp; MySQL
+Redis
+Supabase
+
 </td>
 </tr>
 </table>
+
+<br/>
+
+<img width="100%" height="1" src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.png"/>
+
+<br/>
+
+### Selected Work
+
+<br/>
+
+**Vetra AI** — *Autonomous AI Recruitment SaaS*
+Screens and ranks candidates via vector embeddings and LLM analysis at 95% matching accuracy. FAISS-backed semantic search returns results in under two seconds, paired with a live Svelte and WebSockets dashboard, secured with Supabase Auth and RBAC.
+<sub>Svelte · Supabase · FAISS · LLMs · WebSockets</sub>
+
+<br/>
+
+**Automated Pneumonia Detection** — *CNN-Based Medical Imaging*
+A diagnostic classifier trained on 5,000+ chest X-rays, reaching 90%+ validation accuracy across precision, recall, F1, and AUC-ROC. Transfer learning and augmentation offset limited training data.
+<sub>TensorFlow · Keras · CNN · Transfer Learning</sub>
+
+<br/>
+
+**Pragati Trading** — *B2B & Retail E-Commerce Platform*
+A full marketplace — catalog, cart, checkout, Amazon-style multi-address selection, and an admin dashboard. Redis caching cut backend latency by 60% under high traffic.
+<sub>Next.js · Node.js · Redis · MongoDB · JWT</sub>
+
+<br/>
+
+**Lakshpath Global** — *Visa & Immigration Services Platform*
+A static-first, SEO-optimized site built on Astro and Svelte, scoring a perfect 100 on Lighthouse, with Schema markup driving local search visibility.
+<sub>Astro · Svelte · Tailwind CSS</sub>
 
 <details>
-<summary><code>$ git log --oneline --all | tail -n +5</code></summary>
+<summary><sub><b>Additional projects</b></sub></summary>
 <br/>
 
-| commit | project | notes |
-|---|---|---|
-| `9b1e3f4` | movie-recommender | TF-IDF + cosine similarity over TMDB 5K dataset, served via FastAPI |
-| `4e7c2a9` | ai-code-review | LLM-driven PR analysis with inline comments + diff viewer |
-| `1f5d8c3` | ai-code-completion | Fine-tuned LLM, multi-line completions, <200ms inference |
+**Movie Recommendation System** — content and collaborative filtering over the 5,000-title TMDB dataset, using TF-IDF and cosine similarity, served via FastAPI.
+
+**AI Code Review Environment** — an LLM-powered tool that analyzes pull requests for bugs and vulnerabilities, with inline comments and a diff viewer.
+
+**AI Code Completion Engine** — a fine-tuned LLM delivering context-aware, multi-line completions at sub-200ms latency.
 
 </details>
 
 <br/>
 
-```bash
-$ cat ./experience.log
-```
-
-```
-[Apr 2026 – Jun 2026]  Backend Developer Intern @ Japaate (Ibamaa Pvt. Ltd.)
-                       → built & maintained REST APIs in a fully remote team
-                       → shipped features cross-functionally, tested end-to-end
-
-[2025 – Pursuing]      MCA, Indus University, Ahmedabad
-
-[2022 – 2025]          BCA, VNSGU University · CGPA 8.13/10
-```
+<img width="100%" height="1" src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.png"/>
 
 <br/>
 
-```bash
-$ curl -s api.github.com/stats/bariharsh
-```
+### Experience &amp; Education
 
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Bariharsh&show_icons=true&theme=synthwave&hide_border=true&bg_color=1a1a2e&title_color=6EE7B7&icon_color=F59E0B&text_color=e0e0e0&count_private=true" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bariharsh&layout=compact&theme=synthwave&hide_border=true&bg_color=1a1a2e&title_color=6EE7B7&text_color=e0e0e0&langs_count=8" />
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bariharsh&theme=react-dark&hide_border=true&bg_color=1a1a2e&color=6EE7B7&line=F59E0B&point=ffffff" />
-
-</div>
+<table width="100%">
+<tr><td width="18%"><sub>Apr – Jun 2026</sub></td><td><b>Backend Developer Intern</b>, Japaate (Ibamaa Private Limited) — Remote</td></tr>
+<tr><td><sub>2025 – Pursuing</sub></td><td><b>Master of Computer Applications</b>, Indus University, Ahmedabad</td></tr>
+<tr><td><sub>2022 – 2025</sub></td><td><b>Bachelor of Computer Applications</b>, VNSGU University — CGPA 8.13/10</td></tr>
+</table>
 
 <br/>
 
-```bash
-$ ./contact.sh --reach-out
-```
+<img width="100%" height="1" src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.png"/>
+
+<br/>
 
 <div align="center">
 
-<a href="https://haarshbari.xyz"><img src="https://img.shields.io/badge/-portfolio-1a1a1a?style=for-the-badge&logo=vercel&logoColor=6EE7B7" /></a>
-<a href="https://linkedin.com/in/bariharsh18"><img src="https://img.shields.io/badge/-linkedin-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=6EE7B7" /></a>
-<a href="mailto:harshbari227@gmail.com"><img src="https://img.shields.io/badge/-email-1a1a1a?style=for-the-badge&logo=gmail&logoColor=6EE7B7" /></a>
+<sub>OPEN TO AI ENGINEERING · LLM PRODUCT · FULL STACK ROLES</sub>
 
 <br/><br/>
 
-<sub>open to AI Engineering · LLM Product · Full Stack roles</sub>
+<a href="https://haarshbari.xyz"><b>Portfolio</b></a>
+&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/bariharsh18"><b>LinkedIn</b></a>
+&nbsp;&nbsp;&nbsp;<a href="mailto:harshbari227@gmail.com"><b>Email</b></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Bariharsh&style=flat-square&color=1a1a1a&label=visitors" />
+<sub>© Haarsh Bari</sub>
 
 </div>

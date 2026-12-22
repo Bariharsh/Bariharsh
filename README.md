@@ -1,23 +1,15 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:10B981,100:0D1117&height=180&section=header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:7C3AED,100:22D3EE&height=240&section=header&text=HAARSH%20BARI&fontSize=68&fontColor=E6F9FF&stroke=22D3EE&strokeWidth=1&animation=fadeIn" alt="Haarsh Bari" />
 
-<h1 align="center" style="font-family: 'JetBrains Mono', monospace;">HAARSH BARI</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&height=50&lines=AI%2FML+Engineer;Full+Stack+Developer;Building+agentic+AI+systems" alt="AI/ML Engineer and Full Stack Developer" />
 
-<p align="center">
-<img src="https://img.shields.io/badge/-AI%2FML%20ENGINEER-0D1117?style=flat-square&labelColor=0D1117&color=10B981" height="24"/>
-&nbsp;
-<img src="https://img.shields.io/badge/-FULL%20STACK%20DEVELOPER-0D1117?style=flat-square&labelColor=0D1117&color=F59E0B" height="24"/>
-</p>
+<p><i>"Architecting intelligent systems that ship — not just prototypes that impress."</i></p>
 
-<p align="center"><i>"Architecting intelligent systems that ship — not just prototypes that impress."</i></p>
-
-<br/>
-
-<a href="https://haarshbari.xyz"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
-<a href="https://linkedin.com/in/bariharsh18"><img src="https://img.shields.io/badge/LinkedIn-10B981?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>
-<a href="mailto:harshbari227@gmail.com"><img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" /></a>
-<a href="https://github.com/Bariharsh"><img src="https://img.shields.io/badge/GitHub-10B981?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://haarshbari.xyz"><img src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://linkedin.com/in/bariharsh18"><img src="https://img.shields.io/badge/LinkedIn-22D3EE?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>
+<a href="mailto:harshbari227@gmail.com"><img src="https://img.shields.io/badge/Email-22D3EE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://github.com/Bariharsh"><img src="https://img.shields.io/badge/GitHub-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" /></a>
 
 </div>
 
@@ -65,11 +57,19 @@
 
 <br/>
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:7C3AED,70:22D3EE,100:0D1117&height=3" width="100%" /></div>
 
 <br/>
 
-## &nbsp;🖋️&nbsp; About
+## &nbsp;🛰️&nbsp; Neural Profile
+
+```yaml
+haarsh@neural-core:~$ status
+location : Ahmedabad, India
+studying : MCA, Indus University
+focus    : agentic AI (plan -> act -> complete)
+open_to  : [AI Engineering, LLM Products, Full Stack]
+```
 
 I'm an AI/ML Engineer and Full Stack Developer based in Ahmedabad, India, currently pursuing my **MCA at Indus University**. I work across the entire stack — from fine-tuning LLMs and building FAISS-backed semantic search pipelines, to shipping Next.js frontends and Redis-cached production APIs.
 
@@ -79,11 +79,11 @@ My focus right now is **agentic AI systems** — software that doesn't just resp
 
 <br/>
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:7C3AED,70:22D3EE,100:0D1117&height=3" width="100%" /></div>
 
 <br/>
 
-## &nbsp;🧬&nbsp; Stack
+## &nbsp;⚙️&nbsp; Tech Arsenal
 
 <table width="100%">
 <tr>
@@ -136,11 +136,11 @@ My focus right now is **agentic AI systems** — software that doesn't just resp
 
 <br/>
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:7C3AED,70:22D3EE,100:0D1117&height=3" width="100%" /></div>
 
 <br/>
 
-## &nbsp;🗂️&nbsp; Selected Work
+## &nbsp;🚀&nbsp; Deployed Systems
 
 <br/>
 
@@ -184,11 +184,11 @@ Static-first, SEO-optimized site scoring a perfect **100/100 on Lighthouse**. Sc
 
 <br/>
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:7C3AED,70:22D3EE,100:0D1117&height=3" width="100%" /></div>
 
 <br/>
 
-## &nbsp;💼&nbsp; Experience & Education
+## &nbsp;🧭&nbsp; Mission Log
 
 <table width="100%">
 <tr><td width="15%"><b>Apr 2026 –<br/>Jun 2026</b></td><td width="85%"><b>Backend Developer Intern</b>, Japaate (Ibamaa Private Limited) — Remote<br/><sub>Built & maintained REST APIs; collaborated cross-functionally on feature design, testing, and deployment.</sub></td></tr>
@@ -198,30 +198,30 @@ Static-first, SEO-optimized site scoring a perfect **100/100 on Lighthouse**. Sc
 
 <br/>
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:7C3AED,70:22D3EE,100:0D1117&height=3" width="100%" /></div>
 
 <br/>
 
-## &nbsp;📈&nbsp; GitHub Overview
+## &nbsp;📡&nbsp; Live Telemetry
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Bariharsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=F59E0B&text_color=c9d1d9&count_private=true" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bariharsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=c9d1d9&langs_count=8" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Bariharsh&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A855F7&text_color=c9d1d9&count_private=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bariharsh&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=c9d1d9&langs_count=8" />
 
 <br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Bariharsh&theme=tokyonight&hide_border=true&background=0D1117&ring=10B981&fire=F59E0B" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=Bariharsh&theme=radical&hide_border=true&background=0D1117&ring=22D3EE&fire=A855F7" />
 
 <br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bariharsh&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=10B981&line=F59E0B&point=ffffff" />
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bariharsh&theme=react-dark&hide_border=true&bg_color=0D1117&color=22D3EE&line=A855F7&point=ffffff" />
 
 </div>
 
 <br/>
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="90%" /></div>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:7C3AED,70:22D3EE,100:0D1117&height=3" width="100%" /></div>
 
 <br/>
 
@@ -229,14 +229,14 @@ Static-first, SEO-optimized site scoring a perfect **100/100 on Lighthouse**. Sc
 
 ### Open to opportunities in AI Engineering, LLM Product Development & Full Stack roles
 
-<a href="https://haarshbari.xyz"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
-<a href="https://linkedin.com/in/bariharsh18"><img src="https://img.shields.io/badge/LinkedIn-10B981?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>
-<a href="mailto:harshbari227@gmail.com"><img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://haarshbari.xyz"><img src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://linkedin.com/in/bariharsh18"><img src="https://img.shields.io/badge/LinkedIn-22D3EE?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>
+<a href="mailto:harshbari227@gmail.com"><img src="https://img.shields.io/badge/Email-22D3EE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" /></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Bariharsh&style=flat-square&color=10B981&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=Bariharsh&style=flat-square&color=22D3EE&label=PROFILE+VIEWS" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:10B981,100:0D1117&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:22D3EE&height=100&section=footer" />
